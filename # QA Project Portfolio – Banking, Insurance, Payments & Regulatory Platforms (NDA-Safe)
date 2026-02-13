@@ -1,0 +1,529 @@
+# QA Project Portfolio – Banking, Insurance, Payments & Regulatory Platforms (NDA-Safe)
+
+This repository contains anonymized QA case studies based on my experience as a **Quality Assurance Engineer** supporting enterprise programs across:
+
+- Banking & Customer Data Platforms  
+- Insurance Policy & Election Systems  
+- Payments, Clearing & Settlement Frameworks  
+- Regulatory Reporting & Pension Dashboards  
+- Data Migration & Modernization Testing  
+- Government Digital Platforms  
+
+⚠️ All client names, identifiers, and sensitive implementation details have been generalized to maintain NDA compliance.
+
+---
+
+# Core QA Competencies Demonstrated
+
+- Functional Testing & Regression Testing  
+- End-to-End Workflow Validation  
+- Data Reconciliation & Backend Verification  
+- UAT Support & Stakeholder Coordination  
+- Compliance & Audit-Focused QA  
+- Defect Lifecycle Management (JIRA/ALM)  
+- KPI Tracking (SLA, Defect Leakage, Accuracy)
+
+---
+
+---
+
+# Project Case Studies
+
+---
+
+# 1. Customer 360 Platform – Phase 1 (Customer Data Foundation)
+
+## Domain
+Enterprise Banking – Customer Master Data
+
+## Project Overview
+Phase 1 focused on building a unified customer profile foundation by integrating customer identity, account relationships, and product holdings into a centralized Customer Data Platform.
+
+## Business Goal
+- Eliminate duplicate customer records  
+- Improve servicing efficiency  
+- Enable downstream analytics and reporting
+
+## System Architecture & Flow
+Source Systems → Integration Layer → Customer Master Hub → APIs → Business Channels
+
+## QA & Testing Scope
+- Customer identity validation  
+- Duplicate detection scenarios  
+- Data reconciliation testing  
+- Regression suite execution
+
+## Key Metrics
+- Data accuracy ≥ 98%  
+- Defect leakage ≤ 2%  
+- Regression pass rate ≥ 95%
+
+## Business Impact
+Improved customer data consistency and enabled scalable Customer 360 adoption.
+
+## STAR Story
+**S:** Duplicate profiles impacting servicing  
+**T:** Ensure accurate customer unification  
+**A:** Executed reconciliation + negative testing  
+**R:** Reduced customer data mismatches significantly
+
+---
+
+---
+
+# 2. Customer 360 Platform – Phase 2 (Enhancement & Expansion)
+
+## Overview
+Phase 2 expanded Customer 360 capabilities with additional integrations, enriched attributes, and improved profile workflows.
+
+## Business Goal
+- Enhance customer insights  
+- Improve profile completeness  
+- Strengthen cross-channel consistency
+
+## QA Scope
+- API integration validation  
+- Expanded regression coverage  
+- UAT support and release readiness
+
+## Metrics
+- SLA adherence ≥ 95%  
+- Profile completeness improvement  
+- High severity defects = 0 open at release
+
+## Impact
+Delivered a more reliable and enriched customer intelligence layer.
+
+---
+
+---
+
+# 3. Insurance Election & Policy Validation System
+
+## Domain
+Insurance Administration – Coverage Selection
+
+## Overview
+QA validation of insurance election workflows ensuring correct plan selection, premium mapping, and compliance adherence.
+
+## Business Goal
+- Prevent incorrect coverage enrollment  
+- Ensure accurate premium calculation  
+- Strengthen audit readiness
+
+## Architecture Flow
+Customer Portal → Policy Admin → Premium Engine → Compliance Layer
+
+## QA Scope
+- Functional workflow testing  
+- Negative testing for invalid elections  
+- Premium calculation verification  
+- Regression across renewals
+
+## Metrics
+- First-Time-Right ≥ 95%  
+- Premium accuracy ≥ 98%  
+- Compliance defects = 0
+
+## Impact
+Reduced policy servicing errors and improved operational reliability.
+
+---
+
+---
+
+# 4. CPP – Check Process Platform (Version 2)
+
+## Domain
+Banking Operations – Check Processing
+
+## Overview
+Modernization testing for a check processing platform supporting validation, workflow routing, and transaction posting.
+
+## Business Goal
+- Improve processing automation  
+- Reduce manual exception handling  
+- Ensure secure transaction execution
+
+## QA Scope
+- End-to-end workflow testing  
+- Exception queue validation  
+- Regression across releases
+
+## Metrics
+- Processing accuracy ≥ 99%  
+- Exception SLA ≥ 95%
+
+## Impact
+Improved transaction reliability and reduced operational workload.
+
+---
+
+---
+
+# 5. CBR – Credit Bureau Payment Screen
+
+## Overview
+QA support for credit bureau payment workflows ensuring correct reporting and payment reconciliation.
+
+## QA Scope
+- UI workflow testing  
+- Backend data verification  
+- Negative and boundary testing
+
+## Metrics
+- Data consistency ≥ 98%  
+- Defect leakage ≤ 2%
+
+## Impact
+Improved accuracy of bureau-related payment servicing.
+
+---
+
+---
+
+# 6. Spectrum Parallel Data Migration Testing
+
+## Domain
+Modernization – Legacy to Target Platform Migration
+
+## Overview
+Parallel migration validation ensuring legacy vs target system consistency during banking modernization.
+
+## Business Goal
+- Ensure seamless cutover readiness  
+- Reduce post-migration defects  
+- Validate batch processing integrity
+
+## Architecture
+Legacy Core → ETL Layer → Target Platform → Reconciliation Dashboard
+
+## QA Scope
+- Source-to-target data reconciliation  
+- Parallel run regression  
+- Exception mismatch reporting
+
+## Metrics
+- Migration accuracy ≥ 98%  
+- Batch SLA ≥ 95%
+
+## Impact
+Enabled smooth migration with reduced operational risk.
+
+---
+
+---
+
+# 7. Financial Clearing & Settlement Framework (Switzerland)
+
+## Domain
+Post-Trade Settlement Systems
+
+## Overview
+QA validation of clearing and settlement workflows supporting transaction finality and compliance.
+
+## Architecture Flow
+Trade Input → Validation Engine → Settlement Matching → Audit Ledger
+
+## QA Scope
+- End-to-end settlement lifecycle testing  
+- Exception handling validation  
+- Audit log verification
+
+## Metrics
+- Transaction accuracy ≥ 99%  
+- Zero critical settlement defects
+
+## Impact
+Improved settlement reliability and reduced systemic risk.
+
+---
+
+---
+
+# 8. MLC Life Insurance Platform Testing
+
+## Overview
+Testing of life insurance policy workflows including issuance, premium validation, and claims servicing.
+
+## QA Scope
+- Policy lifecycle functional testing  
+- Premium calculation validation  
+- Compliance-focused regression
+
+## Metrics
+- Premium accuracy ≥ 98%  
+- Compliance defects = 0
+
+## Impact
+Reduced billing errors and strengthened customer trust.
+
+---
+
+---
+
+# 9. Avaloq Core Banking Testing
+
+## Overview
+Regression and integration testing for Avaloq-based banking modules including transaction servicing and reporting.
+
+## QA Scope
+- Account servicing regression  
+- Posting validation  
+- Data consistency verification
+
+## Metrics
+- Regression stability ≥ 97%  
+- Defect leakage ≤ 2%
+
+## Impact
+Improved reliability of core banking operations.
+
+---
+
+---
+
+# 10. HRMS Backend + Frontend Data Verification
+
+## Overview
+QA validation of HRMS workflows ensuring UI values match backend database records.
+
+## QA Scope
+- UI vs DB reconciliation  
+- Payroll integration validation  
+- Role-based access testing
+
+## Metrics
+- Data accuracy ≥ 99%  
+- Zero payroll-critical defects
+
+## Impact
+Reduced manual corrections and improved HR efficiency.
+
+---
+
+---
+
+# 11. Multi-language Payment POS Portal Verification
+
+## Overview
+Testing of a multilingual payment portal supporting cross-border transactions and agent workflows.
+
+## QA Scope
+- Payment workflow validation  
+- Localization testing  
+- Currency conversion verification
+
+## Metrics
+- Transaction accuracy ≥ 99%  
+- Localization defects ≤ 1%
+
+## Impact
+Improved global usability and transaction stability.
+
+---
+
+---
+
+# 12. FCA Registry Extract Service (UK Regulatory Reporting)
+
+## Overview
+Testing extract/reporting workflows generating regulatory registry outputs.
+
+## QA Scope
+- Data reconciliation testing  
+- Audit trail validation  
+- Regression across reporting cycles
+
+## Metrics
+- Audit pass rate ≥ 99%  
+- Zero compliance-critical defects
+
+## Impact
+Reduced regulatory risk through validated reporting accuracy.
+
+---
+
+---
+
+# 13. Pensions Dashboard Platform (PDBP)
+
+## Overview
+QA support for a secure pensions dashboard allowing citizens to view retirement benefits.
+
+## QA Scope
+- Provider API integration testing  
+- Authentication & access control validation  
+- Data aggregation reconciliation
+
+## Metrics
+- Data accuracy ≥ 98%  
+- Authentication defects = 0
+
+## Impact
+Improved pension transparency and secure citizen access.
+
+---
+
+---
+
+# 14. Government e-Marketplace – Catalog Management System
+
+## Overview
+Testing procurement catalog workflows ensuring accurate product listings and approval compliance.
+
+## QA Scope
+- Catalog upload validation  
+- Search/filter testing  
+- Role-based approval verification
+
+## Metrics
+- Listing accuracy ≥ 99%  
+- Defect leakage ≤ 2%
+
+## Impact
+Improved transparency and efficiency in procurement operations.
+
+---
+
+---
+
+# 15. Government e-Marketplace – Briefcase (Digital Locker Style)
+
+## Overview
+Secure document storage and retrieval platform supporting paperless procurement.
+
+## QA Scope
+- Upload/download workflow testing  
+- Access control validation  
+- Security regression
+
+## Metrics
+- Zero security-critical defects  
+- Uptime SLA ≥ 99%
+
+## Impact
+Enabled secure digital documentation and reduced paperwork dependency.
+
+---
+
+---
+
+# LinkedIn Experience Bullets (Project-Based, NDA Safe)
+
+Use these bullets under your QA Engineer role:
+
+- Executed functional, regression, and end-to-end testing across Customer Data Platforms (Customer 360), insurance policy systems, and banking workflow modernization programs.
+- Performed data reconciliation and backend validation for parallel migration initiatives ensuring ≥98% source-to-target accuracy.
+- Supported payment processing, clearing, and settlement validation including exception workflow testing and audit compliance checks.
+- Validated regulatory extract services and pensions dashboard integrations with strong focus on reporting accuracy and secure access controls.
+- Conducted multilingual portal verification and localization testing for cross-border payment platforms.
+- Developed QA documentation including test plans, execution reports, defect summaries, and KPI dashboards to ensure release readiness.
+
+---
+
+# Contact
+
+For collaboration or QA opportunities, feel free to connect via LinkedIn or GitHub.
+
+---
+
+# 16. Document Composition Facility (DCF) – Enterprise Document Generation
+
+## Domain
+Banking Operations – Customer Communication & Statement Generation
+
+## Project Overview
+Document Composition Facility (DCF) was an enterprise initiative focused on generating and managing customer-facing banking documents such as:
+
+- Statements  
+- Notices  
+- Letters  
+- Regulatory communications  
+
+The platform ensured accurate, compliant, and automated document production across multiple banking services.
+
+## Business Goal
+- Automate document generation workflows  
+- Improve accuracy of customer communications  
+- Ensure compliance with regulatory formatting and audit requirements  
+- Reduce manual effort in document preparation  
+
+## System Architecture & Flow
+Core Banking Data → Document Template Engine → Composition Service → Output Channels (PDF/Print/Email)
+
+## QA & Testing Scope
+- Template validation testing  
+- Data mapping verification (source fields → document output)  
+- Regression testing across document types  
+- Negative testing for missing or incorrect customer data  
+- Output validation for PDF layout, formatting, and language rules  
+
+## Key Metrics
+- Document accuracy ≥ 99%  
+- Defect leakage ≤ 2%  
+- SLA adherence for batch generation ≥ 95%  
+- Zero compliance-critical document defects  
+
+## Business Impact
+- Improved reliability of customer communications  
+- Reduced statement generation errors  
+- Enabled scalable automation of document workflows  
+
+## STAR Story
+**S:** Incorrect data mapping caused statement inconsistencies  
+**T:** Ensure accurate document output before production release  
+**A:** Executed template + field-level validation across scenarios  
+**R:** Prevented high-impact customer communication defects and improved accuracy  
+
+---
+
+---
+
+# 17. Creditor Insurance Selection Project (Insurance Election Workflow)
+
+## Domain
+Banking + Insurance – Creditor Coverage Enrollment
+
+## Project Overview
+This project involved QA validation of creditor insurance selection workflows integrated with lending products. Customers could opt into creditor insurance coverage during loan onboarding or servicing.
+
+The system ensured correct plan election, premium calculation, and compliance validation.
+
+## Business Goal
+- Enable seamless creditor insurance enrollment  
+- Prevent incorrect coverage elections  
+- Ensure premium accuracy and audit readiness  
+- Improve customer protection and regulatory compliance  
+
+## System Architecture & Flow
+Loan Origination System → Insurance Election Module → Premium Engine → Policy Administration → Reporting & Compliance
+
+## QA & Testing Scope
+- Functional testing of insurance selection journeys  
+- Validation of eligibility and coverage rules  
+- Premium calculation verification  
+- Negative testing for invalid elections  
+- Regression testing across renewal and servicing updates  
+- UAT support and stakeholder sign-off  
+
+## Key Metrics
+- First-Time-Right (FTR) ≥ 95%  
+- Premium accuracy ≥ 98%  
+- Compliance defects = 0  
+- Regression pass rate ≥ 96%  
+
+## Business Impact
+- Reduced loan-linked insurance enrollment errors  
+- Improved customer experience and coverage reliability  
+- Strengthened compliance through validated workflows  
+
+## STAR Story
+**S:** Edge-case elections were causing incorrect premium mapping  
+**T:** Ensure accurate creditor insurance selection before rollout  
+**A:** Designed boundary test cases and validated premium rules  
+**R:** Reduced election-related defects and improved release stability  
+
+---
+
+---
